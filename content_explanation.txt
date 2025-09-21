@@ -1,0 +1,16 @@
+Title: Automated Resume Relevance Check System
+
+Problem:
+Manual resume shortlisting is slow & inconsistent for placement teams.
+
+Solution:
+Lightweight MVP that extracts resume & JD text, computes Relevance Score, Verdict, Matched & Missing skills, and provides actionable feedback.
+
+Demo:
+- Upload resume & JD → instant score and missing skills (works in seconds).
+
+Tech:
+- Python, PyMuPDF, python-docx
+- Keyword-based matching (MVP). Future: embeddings, LLM feedback, Streamlit dashboard.
+
+Contact: [Your Name] — [email/phone]
